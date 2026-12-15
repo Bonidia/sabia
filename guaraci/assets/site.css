@@ -598,3 +598,21 @@ kbd { font-family: var(--font-mono); font-size: .8em; background: rgba(255,255,2
 .video-link { text-align: center; margin-top: 18px; }
 .video-link a { color: var(--muted, #9fb8b0); font-weight: 600; text-decoration: none; }
 .video-link a:hover { color: var(--teal, #14b8a6); }
+
+/* Bloco "usar online" na seção Como usar */
+.online-box { display: flex; align-items: center; gap: 22px; max-width: 880px; margin: 0 auto 44px; padding: 22px 26px; border-radius: 18px; background: rgba(247, 164, 29, .07); border: 1px solid rgba(247, 164, 29, .35); }
+.online-ico { font-size: 1.8rem; color: var(--sun); flex: none; }
+.online-txt { flex: 1; min-width: 0; }
+.online-txt h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.online-txt p { color: var(--txt-2); font-size: .93rem; margin: 0; }
+.online-txt .online-alt { margin-top: 8px; font-size: .86rem; }
+.online-box .btn { flex: none; }
+@media (max-width: 760px) {
+  .online-box { flex-direction: column; align-items: flex-start; gap: 14px; padding: 20px; }
+  .online-box .btn { align-self: stretch; justify-content: center; }
+}
+
+/* Faixa de apoio do topo: largura inteira do hero, uma linha só; em tela estreita rola dentro dela */
+.hero-grid > .hero-funders { grid-column: 1 / -1; display: flex; flex-wrap: nowrap; align-items: center; gap: 10px; width: 100%; max-width: 100%; min-width: 0; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: 14px; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.hero-funders > * { flex: none; scroll-snap-align: start; }
+.hero-funders .funders-lbl { white-space: nowrap; }
